@@ -8,4 +8,9 @@ in main script:
 OS = < os detection - output in expected format (i.e. linux, win10) >
 import "netset_{}".format(OS)
 
-may need to use getattr and __import__ to get the variable import name.
+may need to use __import__ to get the variable import name.
+i.e.
+```
+var = "datetime"
+module = __import__(var)
+```
